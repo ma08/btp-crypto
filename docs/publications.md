@@ -12,7 +12,7 @@ All papers below come from the Crypto Research Lab, Dept. of CSE, IIT Kharagpur.
 | Gain: Practical Key-Recovery Attacks on Round-reduced PAEQ | SPACE 2016; extended in HaSS 2017 | No | – |
 | DINAMITE: Internal Differential Match-in-the-end Attack on 8-round PAEQ | IET Information Security 2019 | No | – |
 
-The original repository had an empty `PAEQ/` folder. The PAEQ attack code was never committed here.
+The original repository had a `PAEQ` entry, but it was only a dangling submodule pointer (commit `bc29ebe`, no `.gitmodules`) to a separate local repository that was never pushed. So the PAEQ attack code is not available here, and the pointer was removed during cleanup. If that repository turns up, it can be added as `paeq/`.
 
 ---
 

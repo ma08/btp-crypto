@@ -185,6 +185,8 @@ def impossible_differential_gif():
     for i in range(6):
         frames.append(frame(5, pulse=(i % 2 == 0))); durs.append(500)
     frames.append(frame(5, pulse=True)); durs.append(3000)
+    # Open on the complete picture (what GitHub previews and still-image viewers show), then build it up.
+    frames.insert(0, frames[-1]); durs.insert(0, 2500)
     save_gif(frames, durs, os.path.join(OUT, "impossible-differential.gif"))
     frames[-1].save(os.path.join(OUT, "impossible-differential.png"))
 
