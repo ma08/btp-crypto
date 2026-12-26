@@ -359,9 +359,11 @@ def tradeoff_png():
     ax2.set_yticklabels(["2^28.5", "2^29.5", "2^31", "2^32", "2^32.5"])
     ax2.tick_params(axis="y", colors=FWD)
     ax1.axvline(7, color=MUTED, ls=":", lw=1.2)
-    ax1.text(7.1, 2600, "Biham–Keller\noriginal\n(2 TB table, ~4 TB RAM)", fontsize=9, color=MUTED)
+    ax1.annotate("Biham–Keller original\n(2 TB table, ~4 TB RAM)", xy=(7, 2048), xytext=(4.4, 4200), fontsize=9,
+                 color=MUTED, arrowprops=dict(arrowstyle="->", color=MUTED))
     ax1.axvline(2, color=GREEN, ls="--", lw=1.5)
-    ax1.text(2.12, 75, "this implementation:\n64 GB table,\n128.5 GB RAM total", fontsize=9, color=GREEN, weight="bold")
+    ax1.annotate("this implementation:\n64 GB table, 128.5 GB RAM total", xy=(2, 64), xytext=(4.6, 36), fontsize=9,
+                 color=GREEN, weight="bold", arrowprops=dict(arrowstyle="->", color=GREEN))
     ax1.set_title("Data–memory tradeoff: time stays ~2³¹, memory and data trade off", weight="bold")
     ax1.grid(alpha=0.3, which="both")
     fig.tight_layout()
