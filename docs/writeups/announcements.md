@@ -58,7 +58,7 @@ Back in 2015–2017, with Srinath Mandava and under the guidance of Dr. Dhiman S
 
 The attack was "practical" on paper (2^31 operations), but it required ~4 TB of RAM. Our contribution was a data–memory tradeoff and a set of compact data structures that brought it down to 128.5 GB. That was enough to recover full AES-128 and AES-256 keys on a single server in about two days. The work was published at ATIS 2017.
 
-Eight years later, I've cleaned up the repo so that it's actually readable:
+Nearly a decade later, I've cleaned up the repo so that it's actually readable:
 ✅ a from-scratch primer on impossible differential cryptanalysis
 ✅ animations generated from real attack runs
 ✅ a toy-scale version that runs in 30 seconds on a laptop

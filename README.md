@@ -100,7 +100,7 @@ The same group's related work on the CAESAR candidate **PAEQ** (Gain, SPACE 2016
 | Dec 2015 – Mar 2016 | First full-size 5-round AES-128 attack in portable C: hash table, desired pairs, partial keys ([`legacy/`](legacy)) |
 | Oct 2016 | Move to AES-NI; 5-round AES-256 key recovery ([`aes/`](aes)) |
 | 2017 | ATIS 2017 paper; M.Tech thesis; 6-round AES-256 experiments |
-| 2025 | Cleaned up and documented for public release |
+| 2026 | Cleaned up and documented for public release |
 
 ## Credits
 

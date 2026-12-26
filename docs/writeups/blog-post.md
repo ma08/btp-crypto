@@ -6,7 +6,7 @@ tags: [cryptography, aes, cryptanalysis, open-source, c]
 
 # Breaking 5-round AES with 128 GB of RAM
 
-*Open-sourcing the code from my B.Tech and M.Tech theses, eight years later.*
+*Open-sourcing the code from my B.Tech and M.Tech theses, nearly a decade later.*
 
 Between 2015 and 2017, as a dual-degree student at IIT Kharagpur, I spent a lot of my time on a big server in the Crypto Research Lab trying to break AES. Not *real* AES. Nobody breaks full 10-round AES. I was after a 5-round version, using an attack that had existed on paper since 2000 but that, as far as we could tell, nobody had actually run.
 
