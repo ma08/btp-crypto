@@ -94,14 +94,13 @@ The same group's related work on the CAESAR candidate **PAEQ** (Gain, SPACE 2016
 
 ## Project timeline
 
-```mermaid
-timeline
-    title From toy cipher to 5-round AES
-    Aug–Oct 2015 : Mini-AES (4-bit cells) : Mini-AES (8-bit cells) and data sweep
-    Dec 2015–Mar 2016 : Full-size 5-round AES-128 attack in portable C : Hash table + desired-pair tables, partial keys
-    Oct 2016 : Move to AES-NI : 5-round AES-256 key recovery
-    2017 : ATIS 2017 paper : M.Tech thesis · 6-round AES-256 extension
-```
+| When | Milestone |
+|---|---|
+| Aug–Oct 2015 | Mini-AES with 4-bit cells, then 8-bit cells, plus the data sweep ([`mini-aes/`](mini-aes)) |
+| Dec 2015 – Mar 2016 | First full-size 5-round AES-128 attack in portable C: hash table, desired pairs, partial keys ([`legacy/`](legacy)) |
+| Oct 2016 | Move to AES-NI; 5-round AES-256 key recovery ([`aes/`](aes)) |
+| 2017 | ATIS 2017 paper; M.Tech thesis; 6-round AES-256 experiments |
+| 2025 | Cleaned up and documented for public release |
 
 ## Credits
 
