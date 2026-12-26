@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the ATIS 2017 paper below."
+title: "Practical impossible differential cryptanalysis of reduced-round AES"
+authors:
+  - family-names: Kakarla
+    given-names: Sourya
+  - family-names: Mandava
+    given-names: Srinath
+repository-code: "https://github.com/ma08/btp-crypto"
+license: GPL-2.0-only
+preferred-citation:
+  type: conference-paper
+  title: "On the Practical Implementation of Impossible Differential Cryptanalysis on Reduced-Round AES"
+  authors:
+    - family-names: Kakarla
+      given-names: Sourya
+    - family-names: Mandava
+      given-names: Srinath
+    - family-names: Saha
+      given-names: Dhiman
+    - family-names: Roy Chowdhury
+      given-names: Dipanwita
+  collection-title: "Applications and Techniques in Information Security (ATIS 2017)"
+  collection-type: proceedings
+  publisher:
+    name: Springer
+  volume: 719
+  start: 58
+  end: 72
+  year: 2017
+  doi: "10.1007/978-981-10-5421-1_6"
