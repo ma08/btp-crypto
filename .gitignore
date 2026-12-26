@@ -30,3 +30,19 @@
 
 # Debug files
 *.dSYM/
+
+# Build outputs of this repo
+mini-aes/*/idAttack
+mini-aes/*/analysis
+mini-aes/*/xorAll
+aes/aes-ni/test_aesni
+aes/attack/precompute_hashtable
+aes/attack/merge_hashtable
+aes/attack/attack_aes128_5r
+aes/attack/attack_aes256_5r_k1
+aes/attack/attack_aes256_6r_k1
+# Multi-GB attack artefacts
+*.bin
+# Python
+__pycache__/
+.venv/
